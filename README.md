@@ -2,7 +2,7 @@
 
 A game for learning formal logic with Fitch-style natural deduction, dressed as a handheld console.
 
-**Play it:** https://ontoterrorist.github.io/logic-advance/
+**Play it:** https://onto-studio.github.io/logic-advance/
 
 Ten worlds, each with theory and challenges:
 
@@ -36,4 +36,4 @@ Touch or click the screen directly, or use the console buttons. On a keyboard: a
 
 Only the built app: `index.html` (the whole game in one file), `manifest.webmanifest`, `sw.js` (for offline use) and the icons.
 
-Versión en español: https://ontoterrorist.github.io/logica-advance/
+Versión en español: https://onto-studio.github.io/logica-advance/
